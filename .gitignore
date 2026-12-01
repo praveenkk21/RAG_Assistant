@@ -11,7 +11,6 @@ wheels/
 
 # Secrets
 .env
-.env.*
 !.env.example
 
 # Uploaded files and local data
